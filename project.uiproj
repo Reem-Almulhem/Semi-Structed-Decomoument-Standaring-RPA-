@@ -1,0 +1,6 @@
+{
+  "Name": "DU_Exercise2",
+  "ProjectType": "Library",
+  "Description": "Blank Library",
+  "MainFile": "NewActivity.xaml"
+}
